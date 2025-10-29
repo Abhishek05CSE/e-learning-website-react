@@ -68,3 +68,11 @@
     }
   }
 }
+
+/* header */
+.navbar{
+  @apply lg:hidden fixed top-0 left-0 bg-white w-full h-screen flex flex-col items-center justify-center -translate-y-full z-40 transition-transform;
+}
+.navbar.active{
+  @apply translate-y-0;
+}
