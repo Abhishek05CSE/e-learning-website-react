@@ -4,6 +4,7 @@ import FaqSec from "./components/FaqSec"
 import Footer from "./components/Footer"
 import Header from "./components/Header"
 import Hero from "./components/Hero"
+ 
 import Testimonials from "./components/Testimonials"
 
  
@@ -11,7 +12,8 @@ import Testimonials from "./components/Testimonials"
 const App = () => {
   return (
     <div>
-      <Header />
+       
+      {/* <Header />
       <main>
       <Hero />
       <Benifits />
@@ -19,7 +21,7 @@ const App = () => {
       <Testimonials />
       <FaqSec />
       </main>
-      <Footer />
+      <Footer /> */}
     </div>
   )
 }
